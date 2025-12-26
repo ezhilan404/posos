@@ -1,0 +1,5 @@
+evidence/
+logs/
+*.pcap
+*.log
+*.syscalls
