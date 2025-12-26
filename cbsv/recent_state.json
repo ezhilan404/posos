@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "timestamp": null,
+      "corr_hits": [],
+      "pids": [
+        "total_syscalls",
+        "process_activity",
+        "file_activity",
+        "network_activity",
+        "privilege_activity",
+        "unknown_activity"
+      ]
+    },
+    {
+      "timestamp": null,
+      "corr_hits": [],
+      "pids": [
+        "total_syscalls",
+        "process_activity",
+        "file_activity",
+        "network_activity",
+        "privilege_activity",
+        "unknown_activity"
+      ]
+    },
+    {
+      "time": "2025-12-26T07:11:32.669559+00:00",
+      "corr": [],
+      "pids": []
+    }
+  ]
+}

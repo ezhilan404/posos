@@ -1,0 +1,52 @@
+{
+  "samples": 4,
+  "syscalls": {
+    "openat": 120,
+    "read": 450,
+    "write": 12,
+    "execve": 1,
+    "exit_group": 1
+  },
+  "files": {
+    "/etc/ld.so.cache": 11,
+    "/etc/passwd": 1,
+    "/lib/x86_64-linux-gnu/libselinux.so.1": 1,
+    "/lib/x86_64-linux-gnu/libcap.so.2": 1,
+    "/lib/x86_64-linux-gnu/libc.so.6": 1,
+    "/lib/x86_64-linux-gnu/libpcre2-8.so.0": 1,
+    "/proc/filesystems": 1,
+    "/usr/lib/locale/locale-archive": 1,
+    "/usr/share/locale/locale.alias": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_IDENTIFICATION": 1,
+    "/usr/lib/locale/en_US.utf8/LC_IDENTIFICATION": 1,
+    "/usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_MEASUREMENT": 1,
+    "/usr/lib/locale/en_US.utf8/LC_MEASUREMENT": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_TELEPHONE": 1,
+    "/usr/lib/locale/en_US.utf8/LC_TELEPHONE": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_ADDRESS": 1,
+    "/usr/lib/locale/en_US.utf8/LC_ADDRESS": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_NAME": 1,
+    "/usr/lib/locale/en_US.utf8/LC_NAME": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_PAPER": 1,
+    "/usr/lib/locale/en_US.utf8/LC_PAPER": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_MESSAGES": 1,
+    "/usr/lib/locale/en_US.utf8/LC_MESSAGES": 1,
+    "/usr/lib/locale/en_US.utf8/LC_MESSAGES/SYS_LC_MESSAGES": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_MONETARY": 1,
+    "/usr/lib/locale/en_US.utf8/LC_MONETARY": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_COLLATE": 1,
+    "/usr/lib/locale/en_US.utf8/LC_COLLATE": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_TIME": 1,
+    "/usr/lib/locale/en_US.utf8/LC_TIME": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_NUMERIC": 1,
+    "/usr/lib/locale/en_US.utf8/LC_NUMERIC": 1,
+    "/usr/lib/locale/en_US.UTF-8/LC_CTYPE": 1,
+    "/usr/lib/locale/en_US.utf8/LC_CTYPE": 1,
+    "/etc": 1
+  },
+  "operations": {
+    "read": 495,
+    "write": 13
+  }
+}

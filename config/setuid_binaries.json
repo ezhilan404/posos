@@ -1,0 +1,10 @@
+[
+  "/usr/bin/passwd",
+  "/usr/bin/sudo",
+  "/bin/su",
+  "/bin/mount",
+  "/bin/umount",
+  "/usr/bin/chsh",
+  "/usr/bin/chfn",
+  "/usr/bin/newgrp"
+]

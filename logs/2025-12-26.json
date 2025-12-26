@@ -1,0 +1,36 @@
+[
+  {
+    "timestamp": "2025-12-26T06:30:31.801890+00:00",
+    "command": [
+      "echo",
+      "baseline test"
+    ],
+    "trace_enabled": true,
+    "stdout_hash": "198771487dbb94bef7dd9d2509bf1841b186c2699eb3dbccd4f2239c8200b7cf",
+    "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "baseline test\n",
+    "stderr": "",
+    "syscalls_file": "/home/ezhil/posos/evidence/2025-12-26/cmd_1766730631801.syscalls",
+    "operator_context": {
+      "goal": "Initial Foothold",
+      "phase": "recon"
+    }
+  },
+  {
+    "timestamp": "2025-12-26T07:11:32.493191+00:00",
+    "command": [
+      "echo",
+      "baseline test"
+    ],
+    "trace_enabled": true,
+    "stdout_hash": "198771487dbb94bef7dd9d2509bf1841b186c2699eb3dbccd4f2239c8200b7cf",
+    "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "baseline test\n",
+    "stderr": "",
+    "syscalls_file": "/home/ezhil/posos/evidence/2025-12-26/cmd_1766733092493.syscalls",
+    "operator_context": {
+      "goal": "Initial Foothold",
+      "phase": "recon"
+    }
+  }
+]

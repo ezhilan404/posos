@@ -1,0 +1,222 @@
+{
+  "timestamp": "2025-12-26T07:11:32.614126+00:00",
+  "connections": [
+    {
+      "pid": null,
+      "binary": null,
+      "local": "10.80.68.128%wlan0:68",
+      "remote": "10.80.68.88:67",
+      "protocol": "udp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 9962,
+      "binary": "code",
+      "local": "10.80.68.128:44230",
+      "remote": "40.79.141.153:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 9962,
+      "binary": "code",
+      "local": "10.80.68.128:40536",
+      "remote": "20.250.119.64:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "10.80.68.128:51318",
+      "remote": "142.251.221.194:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "10.80.68.128:49228",
+      "remote": "34.107.243.93:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:47174",
+      "remote": "[2606:4700:9761:d8b7:9a3b:626:ccf5:ac50]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:44928",
+      "remote": "[2404:6800:4007:807::200e]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:60126",
+      "remote": "[2606:4700:83b2:7cbc:c2fe:628:5ff2:75c4]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:53260",
+      "remote": "[2606:4700:9761:d8b7:9afd:626:ccf5:ac50]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:53262",
+      "remote": "[2606:4700:9761:d8b7:9afd:626:ccf5:ac50]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:37306",
+      "remote": "[2404:6800:4007:804::2003]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:54080",
+      "remote": "[2404:6800:4007:80c::2003]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:54106",
+      "remote": "[2404:6800:4007:80c::2003]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:40906",
+      "remote": "[2404:6800:4007:805::200e]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:58738",
+      "remote": "[2404:6800:4003:c04::54]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:50342",
+      "remote": "[2404:6800:4007:80e::2001]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:60172",
+      "remote": "[2404:6800:4007:817::2011]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:59878",
+      "remote": "[2404:6800:4007:810::200a]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:55196",
+      "remote": "[2404:6800:4003:c05::77]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:55678",
+      "remote": "[2404:6800:4007:836::200e]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:39468",
+      "remote": "[2606:4700:83b2:7cbc:c2fd:5:5ff2:75c4]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:58792",
+      "remote": "[2404:6800:4007:800::2008]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:50406",
+      "remote": "[2404:6800:4007:837::2003]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    },
+    {
+      "pid": 3678,
+      "binary": "firefox-esr",
+      "local": "[2401:4900:7b84:2f60:dda1:1153:66bb:8d09]:58882",
+      "remote": "[2404:6800:4007:837::2003]:443",
+      "protocol": "tcp",
+      "state": "ESTAB",
+      "timestamp": "2025-12-26T07:11:32.614126+00:00"
+    }
+  ],
+  "listeners": []
+}
